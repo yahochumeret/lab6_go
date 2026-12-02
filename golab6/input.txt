@@ -1,0 +1,7 @@
+hello world
+golang is great
+concurrency
+channels and goroutines
+worker pool
+parallel processing
+горутины 
